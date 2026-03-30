@@ -75,6 +75,11 @@ export const dfs: AlgorithmDefinition = {
     space: 'O(V)',
   },
 
+  improvements: [
+    { name: '반복적 DFS', nameEn: 'Iterative DFS', description: '재귀 대신 스택을 사용하여 스택 오버플로우를 방지합니다. 깊은 그래프에서 안전합니다.' },
+    { name: 'IDDFS', nameEn: 'Iterative Deepening DFS', description: '깊이 제한을 점차 늘리며 DFS를 반복합니다. BFS의 최적성 + DFS의 메모리 효율.', complexity: { space: 'O(d)' } },
+  ],
+
   inputFormat: {
     type: 'graph',
     language: 'json',

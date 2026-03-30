@@ -9,6 +9,7 @@ import { MonacoInputEditor } from '@/components/editor/MonacoInputEditor';
 import { PseudocodePanel } from '@/components/panels/PseudocodePanel';
 import { ComplexityInfo } from '@/components/panels/ComplexityInfo';
 import { StepInfo } from '@/components/panels/StepInfo';
+import { ImprovementsPanel } from '@/components/panels/ImprovementsPanel';
 
 export function AlgorithmPage() {
   const { algorithmId } = useParams<{ algorithmId: string }>();
@@ -94,6 +95,11 @@ export function AlgorithmPage() {
           <div className="rounded-xl border border-slate-800 bg-slate-900 p-4">
             <ComplexityInfo complexity={definition.complexity} />
           </div>
+          {definition.improvements && definition.improvements.length > 0 && (
+            <div className="rounded-xl border border-slate-800 bg-slate-900 p-4">
+              <ImprovementsPanel improvements={definition.improvements} />
+            </div>
+          )}
         </div>
       </div>
 
@@ -115,7 +121,7 @@ export function AlgorithmPage() {
           />
         </div>
         <div className="rounded-xl border border-slate-800 bg-slate-900 p-4">
-          <StepInfo step={currentStep} stepIndex={player.currentStep} />
+          <StepInfo steps={runner.steps} currentStepIndex={player.currentStep} />
         </div>
       </div>
     </div>

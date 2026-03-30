@@ -29,6 +29,12 @@ export const insertionSort: AlgorithmDefinition = {
     space: 'O(1)',
   },
 
+  improvements: [
+    { name: '이진 삽입 정렬', nameEn: 'Binary Insertion Sort', description: '삽입 위치를 이진 탐색으로 찾아 비교 횟수를 O(n log n)으로 줄입니다. 이동 횟수는 동일.' },
+    { name: '셸 정렬', nameEn: 'Shell Sort', description: '간격(gap)을 두고 부분 삽입 정렬을 수행하여 큰 이동을 먼저 처리합니다.', complexity: { time: { best: 'O(n log n)', average: 'O(n^1.5)', worst: 'O(n²)' } } },
+    { name: '팀소트', nameEn: 'TimSort', description: 'Python/Java 기본 정렬. 삽입 정렬 + 병합 정렬 하이브리드로 실제 데이터에서 매우 빠릅니다.', complexity: { time: { best: 'O(n)', average: 'O(n log n)', worst: 'O(n log n)' }, space: 'O(n)' } },
+  ],
+
   inputFormat: {
     type: 'array',
     language: 'json',

@@ -27,6 +27,11 @@ export const bubbleSort: AlgorithmDefinition = {
     space: 'O(1)',
   },
 
+  improvements: [
+    { name: '최적화된 버블 정렬', nameEn: 'Optimized Bubble Sort', description: '교환이 발생하지 않으면 이미 정렬된 것으로 판단하여 조기 종료합니다.', complexity: { time: { best: 'O(n)', average: 'O(n²)', worst: 'O(n²)' } } },
+    { name: '칵테일 정렬', nameEn: 'Cocktail Shaker Sort', description: '양방향으로 교환을 수행하여 양 끝에서 동시에 정렬합니다. 거북이 문제를 완화합니다.' },
+  ],
+
   inputFormat: {
     type: 'array',
     language: 'json',

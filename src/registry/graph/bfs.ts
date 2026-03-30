@@ -75,6 +75,11 @@ export const bfs: AlgorithmDefinition = {
     space: 'O(V)',
   },
 
+  improvements: [
+    { name: '양방향 BFS', nameEn: 'Bidirectional BFS', description: '시작과 목표에서 동시에 탐색하여 탐색 공간을 줄입니다. O(b^(d/2)).', complexity: { time: { best: 'O(b^(d/2))', average: 'O(b^(d/2))', worst: 'O(b^(d/2))' } } },
+    { name: '0-1 BFS', nameEn: '0-1 BFS', description: '가중치가 0 또는 1인 그래프에서 Dijkstra 대신 덱을 사용하여 O(V+E)에 최단 경로를 구합니다.' },
+  ],
+
   inputFormat: {
     type: 'graph',
     language: 'json',

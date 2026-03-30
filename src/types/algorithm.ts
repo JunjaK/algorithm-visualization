@@ -95,6 +95,13 @@ export type InputFormat =
   | { type: 'grid'; language: 'json'; placeholder: string }
   | { type: 'custom'; language: string; placeholder: string };
 
+export interface ImprovementInfo {
+  name: string;
+  nameEn: string;
+  description: string;
+  complexity?: Partial<ComplexityInfo>;
+}
+
 export interface AlgorithmDefinition {
   id: string;
   categoryId: string;
@@ -105,6 +112,7 @@ export interface AlgorithmDefinition {
   complexity: ComplexityInfo;
   inputFormat: InputFormat;
   defaultInput: string;
+  improvements?: ImprovementInfo[];
   generateSteps: (input: string) => AlgorithmStep[];
   parseInput: (raw: string) => unknown;
   validateInput: (parsed: unknown) => string | null;

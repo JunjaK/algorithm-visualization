@@ -28,6 +28,11 @@ export const selectionSort: AlgorithmDefinition = {
     space: 'O(1)',
   },
 
+  improvements: [
+    { name: '이중 선택 정렬', nameEn: 'Double Selection Sort', description: '한 번의 패스에서 최솟값과 최댓값을 동시에 찾아 비교 횟수를 줄입니다.' },
+    { name: '힙 정렬', nameEn: 'Heap Sort', description: '힙 자료구조를 사용하여 최솟값 선택을 O(log n)으로 개선합니다.', complexity: { time: { best: 'O(n log n)', average: 'O(n log n)', worst: 'O(n log n)' } } },
+  ],
+
   inputFormat: {
     type: 'array',
     language: 'json',

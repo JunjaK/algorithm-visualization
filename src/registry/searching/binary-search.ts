@@ -29,6 +29,11 @@ export const binarySearch: AlgorithmDefinition = {
     space: 'O(1)',
   },
 
+  improvements: [
+    { name: '보간 탐색', nameEn: 'Interpolation Search', description: '값의 분포를 고려하여 탐색 위치를 추정합니다. 균등 분포 시 O(log log n).', complexity: { time: { best: 'O(1)', average: 'O(log log n)', worst: 'O(n)' } } },
+    { name: '지수 탐색', nameEn: 'Exponential Search', description: '범위를 지수적으로 확장한 뒤 이진 탐색. 무한 리스트나 앞쪽 데이터 탐색에 유리합니다.' },
+  ],
+
   inputFormat: {
     type: 'custom',
     language: 'json',

@@ -36,6 +36,11 @@ export const fibonacci: AlgorithmDefinition = {
     space: 'O(n)',
   },
 
+  improvements: [
+    { name: '행렬 거듭제곱', nameEn: 'Matrix Exponentiation', description: '[[1,1],[1,0]]^n 행렬 거듭제곱으로 O(log n)에 계산합니다.', complexity: { time: { best: 'O(log n)', average: 'O(log n)', worst: 'O(log n)' } } },
+    { name: '공간 최적화', nameEn: 'Space Optimized', description: '이전 두 값만 유지하여 O(1) 공간에 계산합니다.', complexity: { space: 'O(1)' } },
+  ],
+
   inputFormat: {
     type: 'custom',
     language: 'json',

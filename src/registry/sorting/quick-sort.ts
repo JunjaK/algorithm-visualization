@@ -28,6 +28,12 @@ export const quickSort: AlgorithmDefinition = {
     space: 'O(log n)',
   },
 
+  improvements: [
+    { name: '3-Way Quick Sort', nameEn: '3-Way Partitioning', description: '중복 원소가 많을 때 효과적. 피벗과 같은 원소를 별도 영역으로 분리합니다.' },
+    { name: 'Median-of-Three', nameEn: 'Median-of-Three Pivot', description: '처음, 중간, 끝 세 원소의 중앙값을 피벗으로 선택하여 최악의 경우를 회피합니다.' },
+    { name: '인트로소트', nameEn: 'Introsort', description: 'C++ STL 기본 정렬. 퀵 정렬 + 힙 정렬 + 삽입 정렬 하이브리드로 최악을 O(n log n)으로 보장합니다.', complexity: { time: { best: 'O(n log n)', average: 'O(n log n)', worst: 'O(n log n)' } } },
+  ],
+
   inputFormat: {
     type: 'array',
     language: 'json',

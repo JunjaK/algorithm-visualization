@@ -29,6 +29,11 @@ export const mergeSort: AlgorithmDefinition = {
     space: 'O(n)',
   },
 
+  improvements: [
+    { name: '제자리 병합 정렬', nameEn: 'In-place Merge Sort', description: '추가 배열 없이 병합을 수행합니다. 구현이 복잡하지만 공간을 절약합니다.', complexity: { space: 'O(1)' } },
+    { name: '팀소트', nameEn: 'TimSort', description: '실제 데이터의 정렬된 부분(run)을 활용하여 병합 효율을 높입니다. 최선 O(n).', complexity: { time: { best: 'O(n)', average: 'O(n log n)', worst: 'O(n log n)' } } },
+  ],
+
   inputFormat: {
     type: 'array',
     language: 'json',

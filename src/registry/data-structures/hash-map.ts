@@ -54,6 +54,12 @@ export const hashMap: AlgorithmDefinition = {
     space: 'O(n)',
   },
 
+  improvements: [
+    { name: '오픈 어드레싱', nameEn: 'Open Addressing', description: '별도 체인 대신 테이블 내에서 빈 슬롯을 탐색합니다. 캐시 효율이 좋습니다.' },
+    { name: '로빈 후드 해싱', nameEn: 'Robin Hood Hashing', description: '탐색 거리가 긴 원소가 짧은 원소를 밀어내어 탐색 거리 편차를 줄입니다.' },
+    { name: '쿠쿠 해싱', nameEn: 'Cuckoo Hashing', description: '두 해시 함수를 사용하여 최악 O(1) 탐색을 보장합니다.' },
+  ],
+
   inputFormat: {
     type: 'custom',
     language: 'json',
