@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #0f172a;
+  --color-bg-secondary: #1e293b;
+  --color-bg-tertiary: #334155;
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-accent: #3b82f6;
+  --color-accent-hover: #2563eb;
+  --color-hl-comparing: #eab308;
+  --color-hl-swapping: #ef4444;
+  --color-hl-sorted: #22c55e;
+  --color-hl-active: #3b82f6;
+  --color-hl-pivot: #a855f7;
+  --color-hl-visited: #6b7280;
+  --color-hl-queued: #f97316;
+  --color-hl-found: #22c55e;
+  --color-hl-current: #60a5fa;
+  --color-hl-path: #06b6d4;
+  --color-hl-default: #475569;
+}
+
+body {
+  margin: 0;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
